@@ -1,0 +1,6 @@
+@ivanovamariakt_41_23_1__HostAddress = http://localhost:5113
+
+GET {{ivanovamariakt_41_23_1__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
